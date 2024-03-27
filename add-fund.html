@@ -1272,12 +1272,28 @@ gets 2 confirmation.
                                                 </button>
                                             </div>
                                         </div>
-<h6>After sending to the above address This page will refresh automatically upon receiving bitcoins.</h6><br>
+<h6>After sending to the above address This page will refresh automatically upon receiving bitcoins.</h6><br
 
 <h5 align="center"><img alt="Bitcoin" src="warning.png" style="margin-top: -3px; margin-right: 
 5px;" height="26" width="26">When you get that success message that we have recieved your money, you can close this page,
- it will be automatically added when it gets one confirmation </h5><br>
+ it will be automatically added when it gets two confirmation </h5><br>
 
+ <h5>
+    <button class="badge badge-danger" style="margin-left:5px;" id="downloadBtn"><b>Download PDF</b></button></h5>
+    <script>
+        document.getElementById("downloadBtn").addEventListener("click", function() {
+            // Check if payment condition is met
+            var paymentMade = false; // You need to replace this with your actual payment check logic
+            
+            if (!paymentMade) {
+                alert("Kindly make payment first.");
+            } else {
+                // If payment is made, proceed with the download logic
+                // Replace this with your actual download logic
+                alert("Downloading PDF...");
+            }
+        });
+        </script>
 <div id="messagecontent2" align="center">
 <img src="loading.gif" height="20px" width="20px"><br><br>
  <div id="messagecontent" align="center"><div class="alert alert-danger">Payment not yet completed ! if you sent the money dont close this page until the transaction registered !</div></div>
@@ -1335,6 +1351,7 @@ gets 2 confirmation.
 
 </div>
     <script src="js/bal.js"></script>
+    <script src="js/pdf.js"></script>
      <script type="text/javascript" src="files/jquery.dataTables.min.js"></script>  
     <script type="text/javascript" src="files/dataTables.bootstrap.min.js"></script>   
 

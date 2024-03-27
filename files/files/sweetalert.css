@@ -930,4 +930,18 @@ body.stop-scrolling {
       -moz-transform: translateY(145%);
       -o-transform: translateY(145%);
       transform: translateY(145%); } }
+
+      .downloadButton {
+        background-color: #4CAF50;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+      }
+    
   
